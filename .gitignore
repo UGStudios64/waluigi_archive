@@ -1,0 +1,11 @@
+# File di sistema (Windows e Mac)
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Impostazioni locali dell'editor
+.vscode/
+
+# File temporanei o bozze
+*.tmp
+*.log
